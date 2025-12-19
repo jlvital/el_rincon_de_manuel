@@ -1,0 +1,19 @@
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+[tool.isort]
+profile = "black"
+line_length = 88
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+# Solo reglas seguras y no intrusivas
+select = [
+    "F",  # pyflakes (imports no usados, variables no usadas, errores reales)
+]
+
+# Ruff NO formatea (Black manda)
+fix = false
